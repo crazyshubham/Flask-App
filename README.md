@@ -18,6 +18,20 @@ Users can:
 
 ---
 
+## Screenshots
+
+### Login Page
+![Login](screenshots/login authentication.png)
+
+### Home Page
+![Home](screenshots/home.png)
+
+### User Entry
+![User Entry](screenshots/user entry.png)
+
+### Result
+![Result](screenshots/result.png)
+
 ## 🚀 Features
 
 * 🔐 User Authentication (Register & Login)
