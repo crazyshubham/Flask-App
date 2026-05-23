@@ -20,10 +20,10 @@ Users can:
 
 ## Screenshots
 
-### Login Page
-![Login](screenshots/login authentication.png)
+### Login Authentication
+![Login Authentication](screenshots/login authentication.png)
 
-### Home Page
+### Home
 ![Home](screenshots/home.png)
 
 ### User Entry
