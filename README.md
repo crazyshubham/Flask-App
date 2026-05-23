@@ -21,13 +21,13 @@ Users can:
 ## Screenshots
 
 ### Login Authentication
-![Login Authentication](screenshots/login authentication.png)
+![Login Authentication](screenshots/login.png)
 
 ### Home
 ![Home](screenshots/home.png)
 
 ### User Entry
-![User Entry](screenshots/user entry.png)
+![User Entry](screenshots/user_entry.png)
 
 ### Result
 ![Result](screenshots/result.png)
