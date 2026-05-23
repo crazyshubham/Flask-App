@@ -24,7 +24,7 @@ Users can:
 ![Login Authentication](screenshots/login.png)
 
 ### Home
-![Home](screenshots/home.png)
+![Home](screenshots/home2.png)
 
 ### User Entry
 ![User Entry](screenshots/user_entry.png)
