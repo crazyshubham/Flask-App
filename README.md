@@ -162,14 +162,14 @@ http://127.0.0.1:5000/
 ## ⚠️ Limitations
 
 * Uses basic NLTK model (limited accuracy)
-* No password hashing (not production-ready)
+* Accounts use salted scrypt hashes in SQLite.
 * Basic UI design
 
 ---
 
 ## 🔮 Future Improvements
 
-* 🔐 Add password hashing (bcrypt)
+* Add verified account recovery.
 * 🤖 Upgrade to SpaCy / Transformers
 * 🎨 Improve UI (React / Tailwind)
 * 📊 Add more NLP features:
@@ -189,3 +189,13 @@ http://127.0.0.1:5000/
 ## 📜 License
 
 This project is for **educational purposes only**.
+
+## Account storage
+
+Set SECRET_KEY to a strong random secret shared by all production workers.
+Without it, sessions expire on restart and may fail across workers.
+Set ACCOUNT_DB to a private persistent SQLite path on the server (default instance/accounts.sqlite3).
+Use Python 3.11+ and run python -m unittest before deployment.
+
+The old JSON accounts are retired. Register again with a new password.
+Change any reused passwords elsewhere. Removing the file does not erase Git history.

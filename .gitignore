@@ -1,0 +1,5 @@
+users.json
+instance/
+*.sqlite3*
+.env
+__pycache__/
