@@ -8,12 +8,14 @@ nltk.download('maxent_ne_chunker_tab')
 nltk.download('words')
 
 from flask import Flask, render_template, request, redirect, session
-from db import *
+from db import Database
+import os
+import secrets
 from nltk import word_tokenize, pos_tag, ne_chunk
 from nltk.tree import Tree
 
 app = Flask(__name__)
-app.secret_key = "your_secret_key_here"
+app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
 
 dbo = Database()
 
@@ -39,6 +41,8 @@ def perform_registration():
     email = request.form.get('User_email')
     password = request.form.get('User_password')
 
+    if not (name and name.strip() and email and email.strip() and password):
+        return render_template("register.html", message="All fields are required."), 400
     response = dbo.insert(name, email, password)
 
     if response:
@@ -54,6 +58,7 @@ def perform_login():
     response = dbo.search(email, password)
 
     if response:
+        session.clear()
         session['logged_in'] = 1
         return redirect('/profile')
     else:
@@ -104,4 +109,4 @@ def perform_ner():
         return redirect('/')
 
 if __name__ == '__main__':  
-    app.run(debug=True)
+    app.run()
